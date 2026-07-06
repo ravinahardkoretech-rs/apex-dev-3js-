@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ApexDev</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <section class="navbar">
+      <div id="three-container"></div>
+      <div class="container">
+        <div class="nav">
+          <div class="logo">
+            <h1>ApexDev</h1>
+          </div>
+          <div class="list">
+            <button class="menu-toggle" id="menu-toggle" style="color: #7758dd">
+              ☰
+            </button>
+            <ul class="nav-list" id="nav-list">
+              <li class="home"><a href="index.html">Home</a></li>
+              <li class="home"><a href="#about">About</a></li>
+              <li class="home"><a href="#services">Services</a></li>
+              <li class="home"><a href="#projects">Projects</a></li>
+              <li class="home"><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="theme">
+            <button class="dark-button" onclick="darkTheme()">
+              <i class="fa fa-sun-o" aria-hidden="true"></i
+              ><i class="fa fa-moon-o" aria-hidden="true"></i>
+            </button>
+            <button id="openModal" class="get-theme">Get Started</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="hero" id="home">
+      <div id="three-container"></div>
+      <div class="hero-content">
+        <h1>
+          We Build Digital <span><br />Experiences</span>
+        </h1>
+
+        <p>
+          ApexDev is a creative web development agency that builds fast, modern
+          and responsive websites.
+        </p>
+
+        <div class="hero-btns">
+          <button class="get-theme btn-prim">
+            <a href="https://www.hardkore.tech/" target="_blank"
+              >Explore Work</a
+            >
+          </button>
+          <button class="get-theme btn-second">
+            <a
+              href="https://youtu.be/UOmbmTO1gC4?si=s0lWAxmYmjUyqpGj"
+              target="_blank"
+            >
+              <div class="icon-cont">
+                <i class="fa fa-play-circle-o" aria-hidden="true"></i>
+                <p>Watch Video</p>
+              </div></a
+            >
+          </button>
+        </div>
+
+        <div class="stats">
+          <div class="stat-box">
+            <div class="icon-cont">
+              <i
+                style="color: #7758dd"
+                class="fa fa-smile-o"
+                aria-hidden="true"
+              ></i>
+            </div>
+            <h2>120+</h2>
+            <p>Happy Clients</p>
+          </div>
+
+          <div class="stat-box">
+            <div class="icon-cont">
+              <i
+                style="color: rgb(27, 27, 202)"
+                class="fa fa-folder-open-o"
+                aria-hidden="true"
+              ></i>
+            </div>
+            <h2>230+</h2>
+            <p>Projects Done</p>
+          </div>
+
+          <div class="stat-box">
+            <div class="icon-cont">
+              <i
+                style="color: green"
+                class="fa fa-trophy"
+                aria-hidden="true"
+              ></i>
+            </div>
+            <h2>5+</h2>
+            <p>Awards Won</p>
+          </div>
+
+          <div class="stat-box">
+            <div class="icon-cont">
+              <i
+                style="color: orangered"
+                class="fa fa-users"
+                aria-hidden="true"
+              ></i>
+            </div>
+            <h2>10+</h2>
+            <p>Team Members</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <!-- <img src="images/developer.jpg" alt="Developer" /> -->
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="section-title">
+        <h2>Why Choose Us?</h2>
+        <p>
+          We combine creativity with technology to deliver the best results.
+        </p>
+      </div>
+
+      <div class="feature-container">
+        <div
+          class="feature-card"
+          onmouseenter="startCardAnimation(0)"
+          onmouseleave="stopCardAnimation(0)"
+        >
+          <div class="canvas-container">
+            <canvas id="canvas-card-0"></canvas>
+          </div>
+          <div class="icon-container">
+            <i style="color: #7758dd" class="fa fa-bolt" aria-hidden="true"></i>
+          </div>
+          <div class="card-text">
+            <h3>Fast Performance</h3>
+            <p>Optimized code and best practices for blazing fast websites.</p>
+          </div>
+        </div>
+
+        <div
+          class="feature-card"
+          onmouseenter="startCardAnimation(1)"
+          onmouseleave="stopCardAnimation(1)"
+        >
+          <div class="canvas-container">
+            <canvas id="canvas-card-1"></canvas>
+          </div>
+          <div class="icon-container">
+            <i
+              style="color: rgb(20, 20, 192)"
+              class="fa fa-globe"
+              aria-hidden="true"
+            ></i>
+          </div>
+          <div class="card-text">
+            <h3>Fully Responsive</h3>
+            <p>Websites that looks perfect on all devices and screen sizes.</p>
+          </div>
+        </div>
+
+        <div
+          class="feature-card"
+          onmouseenter="startCardAnimation(2)"
+          onmouseleave="stopCardAnimation(2)"
+        >
+          <div class="canvas-container">
+            <canvas id="canvas-card-2"></canvas>
+          </div>
+          <div class="icon-container">
+            <i style="color: green" class="fa fa-shield" aria-hidden="true"></i>
+          </div>
+          <div class="card-text">
+            <h3>Secure & Reliable</h3>
+            <p>We follow best security practises to keep your data safe.</p>
+          </div>
+        </div>
+
+        <div
+          class="feature-card"
+          onmouseenter="startCardAnimation(3)"
+          onmouseleave="stopCardAnimation(3)"
+        >
+          <div class="canvas-container">
+            <canvas id="canvas-card-3"></canvas>
+          </div>
+          <div class="icon-container">
+            <i
+              style="color: orangered"
+              class="fa fa-file"
+              aria-hidden="true"
+            ></i>
+          </div>
+          <div class="card-text">
+            <h3>Modern Design</h3>
+            <p>Clean, modern and user friendly designs that convert.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="projects">
+      <div class="project-header">
+        <div>
+          <h2>Our Recent Projects</h2>
+          <p>Some awesome projects we have worked on.</p>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <div class="project-card">
+          <a href="to-do.html" target="_blank">
+            <img src="images/to-do2.jfif" alt="to-do" />
+            <div class="project-info">
+              <h3>To-Do List</h3>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="project-card">
+          <a href="clock.html" target="_blank">
+            <img src="images/clock.jpg" alt="" />
+            <div class="project-info">
+              <h3>Clock</h3>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="project-card">
+          <a href="password.html" target="_blank">
+            <img src="images/password.jpg" alt="" />
+            <div class="project-info">
+              <h3>Password Generator</h3>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="project-card">
+          <a href="expense-tracker.html" target="_blank">
+            <img src="images/expense-tracker.jpg" alt="" />
+            <div class="project-info">
+              <h3>Expense Tracker</h3>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="about-section">
+      <h2>About ApexDev</h2>
+      <p class="subtitle">
+        Creating modern digital experiences that help businesses grow.
+      </p>
+
+      <div class="about-container">
+        <div
+          class="about-card"
+          onmouseenter="startAboutAnimation(0, '🚀')"
+          onmouseleave="stopAboutAnimation(0)"
+        >
+          <div class="about-canvas-wrapper">
+            <canvas id="canvas-about-0"></canvas>
+          </div>
+          <div class="about-card-content">
+            <h3>🚀 Our Mission</h3>
+            <p>
+              We build fast, responsive, and visually stunning websites that
+              help businesses establish a powerful online presence.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="about-card"
+          onmouseenter="startAboutAnimation(1, '💡')"
+          onmouseleave="stopAboutAnimation(1)"
+        >
+          <div class="about-canvas-wrapper">
+            <canvas id="canvas-about-1"></canvas>
+          </div>
+          <div class="about-card-content">
+            <h3>💡 Our Vision</h3>
+            <p>
+              To become a trusted digital partner by delivering innovative web
+              solutions that drive growth and success.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="about-card"
+          onmouseenter="startAboutAnimation(2, '🎯')"
+          onmouseleave="stopAboutAnimation(2)"
+        >
+          <div class="about-canvas-wrapper">
+            <canvas id="canvas-about-2"></canvas>
+          </div>
+          <div class="about-card-content">
+            <h3>🎯 What We Do</h3>
+            <p>
+              From business websites and landing pages to web applications, we
+              create custom solutions tailored to your needs.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="about-card"
+          onmouseenter="startAboutAnimation(3, '⭐️')"
+          onmouseleave="stopAboutAnimation(3)"
+        >
+          <div class="about-canvas-wrapper">
+            <canvas id="canvas-about-3"></canvas>
+          </div>
+          <div class="about-card-content">
+            <h3>⭐️ Why Choose Us</h3>
+            <p>
+              Modern design, clean code, mobile-first development, SEO-friendly
+              structure, and reliable support.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Services</h2>
+          <p>Professional solutions to help your business succeed online.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>
+              Custom websites built with modern technologies for speed,
+              performance, and scalability.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>Responsive Design</h3>
+            <p>
+              Mobile-friendly websites that provide a seamless experience across
+              all devices.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>
+              Clean and intuitive interfaces designed to improve engagement and
+              user satisfaction.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🚀</div>
+            <h3>Landing Pages</h3>
+            <p>
+              High-converting landing pages that help generate leads and grow
+              your business.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">⚡</div>
+            <h3>Web Applications</h3>
+            <p>
+              Powerful and scalable web applications tailored to your business
+              requirements.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span>CONTACT US</span>
+            <h2>Let's Build Something Amazing Together</h2>
+
+            <p>
+              Have a project in mind? We'd love to hear about it. Get in touch
+              and let's discuss how we can help bring your ideas to life.
+            </p>
+
+            <div class="contact-details">
+              <p>📧 hello@apexdev.com</p>
+              <p>📱 +91 98765 43210</p>
+              <p>📍 India</p>
+            </div>
+          </div>
+
+          <form class="contact-form">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" onclick="alert('Message Sent')">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <div class="modal" id="projectModal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+
+        <h2>Project Brief</h2>
+        <p>Tell us about your project and we'll get back to you.</p>
+
+        <form>
+          <input type="text" placeholder="Your Name" required />
+
+          <input type="email" placeholder="Your Email" required />
+
+          <select required>
+            <option value="">Select Project Type</option>
+            <option>Business Website</option>
+            <option>Portfolio Website</option>
+            <option>E-Commerce Store</option>
+            <option>Landing Page</option>
+            <option>Web Application</option>
+          </select>
+
+          <textarea
+            rows="5"
+            placeholder="Describe your project..."
+            required
+          ></textarea>
+
+          <button type="submit" class="submit-btn">Submit Request</button>
+        </form>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  </body>
+</html>
